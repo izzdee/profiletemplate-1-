@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Profile - Deeksha</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffe6f0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #d63384;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 48px;
+      color: #ff4d94;
+    }
+
+    .profile-container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: #fff0f5;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #ff99cc;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      padding: 0 20px;
+    }
+
+    .contact-info {
+      margin-top: 30px;
+      font-size: 16px;
+    }
+
+    .balloon {
+      position: absolute;
+      width: 30px;
+      height: 40px;
+      background: pink;
+      border-radius: 50%;
+      animation: float 8s infinite ease-in;
+      opacity: 0.7;
+    }
+
+    .balloon::before {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      width: 2px;
+      height: 20px;
+      background: #d63384;
+      transform: translateX(-50%);
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) translateX(0);
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-100vh) translateX(50px);
+        opacity: 0;
+      }
+    }
+
+    /* Multiple balloons */
+    .balloon:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .balloon:nth-child(2) { left: 30%; animation-delay: 2s; background: #ff99cc; }
+    .balloon:nth-child(3) { left: 50%; animation-delay: 4s; background: #ffcce6; }
+    .balloon:nth-child(4) { left: 70%; animation-delay: 1s; background: #ff66b2; }
+    .balloon:nth-child(5) { left: 90%; animation-delay: 3s; background: #ffb3d9; }
+
+  </style>
+</head>
+<body>
+
+  <!-- Floating Heart Balloons -->
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+
+  <h1>My Profile</h1>
+
+  <div class="profile-container">
+    <h2>Deeksha</h2>
+    
+    <!-- Profile Image -->
+    <img src="dee.png" alt="Deeksha's photo" class="profile-pic">
+
+    <p>
+      I'm a passionate Computer Science Engineering student who loves exploring the intersection of technology and creativity. From designing websites to solving logic puzzles, I enjoy learning new things every day. I believe in hard work, continuous improvement, and always staying curious in this fast-moving digital world.
+    </p>
+
+    <div class="contact-info">
+      📧 Email: deeksha@example.com<br>
+      📞 Phone: +91 98765 43210<br>
+      📍 Address: 123 Pink Lane, Tech City, India
+    </div>
+  </div>
+
+</body>
+</html>
